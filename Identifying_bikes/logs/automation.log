@@ -1,0 +1,453 @@
+18:10:40.565 [pool-3-thread-1] ERROR - Parsing issue: multiple points
+18:10:40.602 [pool-3-thread-1] ERROR - Parsing issue: multiple points
+18:10:40.627 [pool-3-thread-1] ERROR - Parsing issue: multiple points
+18:10:40.649 [pool-3-thread-1] ERROR - Parsing issue: multiple points
+18:10:40.674 [pool-3-thread-1] ERROR - Parsing issue: multiple points
+18:10:40.735 [pool-3-thread-1] ERROR - Parsing issue: multiple points
+18:10:40.829 [pool-3-thread-1] ERROR - Parsing issue: multiple points
+18:10:40.860 [pool-3-thread-1] ERROR - Parsing issue: multiple points
+18:10:40.938 [pool-3-thread-1] ERROR - Parsing issue: multiple points
+18:10:41.084 [pool-3-thread-1] ERROR - Parsing issue: multiple points
+18:10:41.188 [pool-3-thread-3] INFO  - STEP: User selects Chennai city
+18:10:41.188 [pool-3-thread-3] INFO  - Selecting Chennai city
+18:10:41.347 [pool-3-thread-1] INFO  - Data written to Excel: UpcomingBikes
+18:10:41.771 [pool-3-thread-3] INFO  - STEP: Fetching used car models
+18:10:42.162 [pool-3-thread-3] INFO  - Car found: Maruti Swift Dzire VXI AT BSVI
+18:10:42.166 [pool-3-thread-3] INFO  - Car found: Maruti Celerio VXI
+18:10:42.170 [pool-3-thread-3] INFO  - Car found: MG Hector Sharp DCT
+18:10:42.175 [pool-3-thread-3] INFO  - Car found: Toyota Corolla Altis 1.8 J
+18:10:42.178 [pool-3-thread-3] INFO  - Car found: Maruti Swift Dzire VXI 1.2
+18:10:42.182 [pool-3-thread-3] INFO  - Car found: Honda WR-V Exclusive Petrol
+18:10:42.185 [pool-3-thread-3] INFO  - Car found: Hyundai i10 Era 1.1
+18:10:42.190 [pool-3-thread-3] INFO  - Car found: Hyundai EON D Lite Plus
+18:10:42.195 [pool-3-thread-3] INFO  - Car found: Toyota Innova 2.5 VX 8 STR
+18:10:42.199 [pool-3-thread-3] INFO  - Car found: Toyota Fortuner 4X4 Diesel AT BSVI
+18:10:42.202 [pool-3-thread-3] INFO  - Car found: Renault KWID 1.0 RXT Optional AT 2016-2019
+18:10:42.207 [pool-3-thread-3] INFO  - Car found: Mercedes-Benz E-Class Expression E 220 d BSIV
+18:10:42.376 [pool-3-thread-3] INFO  - All used cars written to Excel sheet: UsedCars
+18:10:44.224 [pool-3-thread-1] INFO  - ========== TEST EXECUTION FINISHED ==========
+18:10:44.435 [pool-3-thread-2] INFO  - ========== TEST EXECUTION FINISHED ==========
+18:10:45.395 [pool-3-thread-3] INFO  - ========== TEST EXECUTION FINISHED ==========
+18:16:02.724 [pool-3-thread-3] INFO  - ========== TEST EXECUTION STARTED ==========
+18:16:05.856 [pool-3-thread-3] INFO  - Browser initialized
+18:16:05.856 [pool-3-thread-2] INFO  - Browser initialized
+18:16:05.864 [pool-3-thread-1] INFO  - Browser initialized
+18:16:11.625 [pool-3-thread-2] INFO  - Navigated to application URL: https://www.zigwheels.com/
+18:16:11.640 [pool-3-thread-2] INFO  - User launched ZigWheels
+18:16:11.961 [pool-3-thread-3] INFO  - Navigated to application URL: https://www.zigwheels.com/
+18:16:11.962 [pool-3-thread-3] INFO  - STEP: User opens the application
+18:16:12.176 [pool-3-thread-2] INFO  - Click Login button
+18:16:12.176 [pool-3-thread-2] INFO  - Clicking Login button
+18:16:12.551 [pool-3-thread-3] INFO  - STEP: User clicks on MORE button
+18:16:12.715 [pool-3-thread-2] INFO  - Click Google option
+18:16:12.715 [pool-3-thread-2] INFO  - Clicking Google button
+18:16:13.124 [pool-3-thread-2] INFO  - Switching to Google tab
+18:16:13.124 [pool-3-thread-2] INFO  - Switching to Google login tab
+18:16:13.172 [pool-3-thread-2] INFO  - Entering invalid email
+18:16:13.173 [pool-3-thread-2] INFO  - Entering email: Rohan@.com
+18:16:14.590 [pool-3-thread-1] INFO  - Navigated to application URL: https://www.zigwheels.com/
+18:16:14.598 [pool-3-thread-1] INFO  - ZigWheels website launched
+18:16:14.600 [pool-3-thread-1] INFO  - Hovering on: NEW BIKES
+18:16:14.600 [pool-3-thread-1] INFO  - Hovering NEW BIKES
+18:16:15.413 [pool-3-thread-1] INFO  - Selecting option: Upcoming Bikes
+18:16:15.413 [pool-3-thread-1] INFO  - Click Upcoming Bikes
+18:16:16.826 [pool-3-thread-3] INFO  - STEP: User selects Chennai city
+18:16:16.826 [pool-3-thread-3] INFO  - Selecting Chennai city
+18:16:17.299 [pool-3-thread-3] INFO  - STEP: Fetching used car models
+18:16:18.256 [pool-3-thread-3] INFO  - Car found: Honda City VX Apex Edition CVT
+18:16:18.260 [pool-3-thread-3] INFO  - Car found: Honda WR-V Exclusive Petrol
+18:16:18.264 [pool-3-thread-3] INFO  - Car found: Mercedes-Benz E-Class Expression E 220 d BSIV
+18:16:18.268 [pool-3-thread-3] INFO  - Car found: Hyundai Grand i10 AT Sportz
+18:16:18.271 [pool-3-thread-3] INFO  - Car found: BMW 3 Series 320d Luxury Line
+18:16:18.275 [pool-3-thread-3] INFO  - Car found: Maruti Baleno 1.2 Delta
+18:16:18.279 [pool-3-thread-3] INFO  - Car found: 60 Used Honda City
+18:16:18.283 [pool-3-thread-3] INFO  - Car found: 53 Used Hyundai i20
+18:16:18.286 [pool-3-thread-3] INFO  - Car found: 54 Used Maruti Swift
+18:16:18.289 [pool-3-thread-3] INFO  - Car found: 44 Used Hyundai Creta
+18:16:18.292 [pool-3-thread-3] INFO  - Car found: 40 Used Honda Amaze
+18:16:18.296 [pool-3-thread-3] INFO  - Car found: 40 Used Kia Seltos
+18:16:18.298 [pool-3-thread-3] INFO  - Car found: 29 Used Volkswagen Polo
+18:16:18.302 [pool-3-thread-3] INFO  - Car found: 29 Used Renault KWID
+18:16:18.305 [pool-3-thread-3] INFO  - Car found: 27 Used Maruti Baleno
+18:16:18.307 [pool-3-thread-3] INFO  - Car found: Maruti Alto 800 LXI
+18:16:18.311 [pool-3-thread-3] INFO  - Car found: Jeep Compass 2.0 Longitude Option AT
+18:16:18.314 [pool-3-thread-3] INFO  - Car found: Jaguar XE 2.0L Diesel Portfolio
+18:16:18.318 [pool-3-thread-3] INFO  - Car found: Maruti Celerio ZXI AT Optional
+18:16:18.321 [pool-3-thread-3] INFO  - Car found: Mercedes-Benz GLA Class 200
+18:16:18.324 [pool-3-thread-3] INFO  - Car found: BMW X7 xDrive40d M Sport
+18:16:18.524 [pool-3-thread-3] INFO  - All used cars written to Excel sheet: UsedCars
+18:16:18.591 [pool-3-thread-2] INFO  - Fetching error message
+18:16:19.188 [pool-3-thread-2] INFO  - Error Message: Enter a valid email or phone number
+18:16:19.189 [pool-3-thread-2] INFO  - Captured Error Message: Enter a valid email or phone number
+18:16:20.849 [pool-3-thread-3] INFO  - ========== TEST EXECUTION FINISHED ==========
+18:16:21.480 [pool-3-thread-2] INFO  - ========== TEST EXECUTION FINISHED ==========
+18:16:29.838 [pool-3-thread-1] INFO  - ========== TEST EXECUTION FINISHED ==========
+18:19:36.978 [pool-3-thread-1] INFO  - ========== TEST EXECUTION STARTED ==========
+18:19:39.238 [pool-3-thread-1] INFO  - Browser initialized
+18:19:39.240 [pool-3-thread-3] INFO  - Browser initialized
+18:19:46.407 [pool-3-thread-1] INFO  - Navigated to application URL: https://www.zigwheels.com/
+18:19:46.417 [pool-3-thread-1] INFO  - ZigWheels website launched
+18:19:46.418 [pool-3-thread-1] INFO  - Hovering on: NEW BIKES
+18:19:46.418 [pool-3-thread-1] INFO  - Hovering NEW BIKES
+18:19:46.499 [pool-3-thread-3] INFO  - Navigated to application URL: https://www.zigwheels.com/
+18:19:46.499 [pool-3-thread-3] INFO  - STEP: User opens the application
+18:19:47.025 [pool-3-thread-3] INFO  - STEP: User clicks on MORE button
+18:19:47.026 [pool-3-thread-1] INFO  - Selecting option: Upcoming Bikes
+18:19:47.026 [pool-3-thread-1] INFO  - Hover + Click Upcoming Bikes
+18:19:49.318 [pool-3-thread-1] INFO  - Selecting manufacturer: Honda
+18:19:49.318 [pool-3-thread-1] INFO  - Clicking Honda
+18:19:50.652 [pool-3-thread-3] INFO  - STEP: User selects Chennai city
+18:19:50.652 [pool-3-thread-3] INFO  - Selecting Chennai city
+18:19:51.019 [pool-3-thread-3] INFO  - STEP: Fetching used car models
+18:19:51.217 [pool-3-thread-3] WARN  - Stale element, retrying...
+18:19:51.481 [pool-3-thread-3] INFO  - Car found: Hyundai Creta SX Adventure Edition
+18:19:51.485 [pool-3-thread-3] INFO  - Car found: Mercedes-Benz GLA Class 200
+18:19:51.489 [pool-3-thread-3] INFO  - Car found: Volvo S60 D4 KINETIC
+18:19:51.492 [pool-3-thread-3] INFO  - Car found: Mercedes-Benz E-Class Expression E 220 d BSIV
+18:19:51.496 [pool-3-thread-3] INFO  - Car found: Hyundai Grand i10 AT Sportz
+18:19:51.499 [pool-3-thread-3] INFO  - Car found: BMW 3 Series 320d Luxury Line
+18:19:51.503 [pool-3-thread-3] INFO  - Car found: 60 Used Honda City
+18:19:51.506 [pool-3-thread-3] INFO  - Car found: 53 Used Hyundai i20
+18:19:51.510 [pool-3-thread-3] INFO  - Car found: 54 Used Maruti Swift
+18:19:51.513 [pool-3-thread-3] INFO  - Car found: 44 Used Hyundai Creta
+18:19:51.516 [pool-3-thread-3] INFO  - Car found: 40 Used Honda Amaze
+18:19:51.522 [pool-3-thread-3] INFO  - Car found: 40 Used Kia Seltos
+18:19:51.661 [pool-3-thread-3] INFO  - All used cars written to Excel sheet: UsedCars
+18:19:53.421 [pool-3-thread-3] INFO  - ========== TEST EXECUTION FINISHED ==========
+18:20:02.532 [pool-3-thread-1] INFO  - ========== TEST EXECUTION FINISHED ==========
+18:20:52.182 [pool-3-thread-1] INFO  - ========== TEST EXECUTION STARTED ==========
+18:20:54.990 [pool-3-thread-3] INFO  - Browser initialized
+18:20:54.991 [pool-3-thread-1] INFO  - Browser initialized
+18:20:54.990 [pool-3-thread-2] INFO  - Browser initialized
+18:21:02.331 [pool-3-thread-1] INFO  - Navigated to application URL: https://www.zigwheels.com/
+18:21:02.331 [pool-3-thread-2] INFO  - Navigated to application URL: https://www.zigwheels.com/
+18:21:02.340 [pool-3-thread-2] INFO  - User launched ZigWheels
+18:21:02.341 [pool-3-thread-1] INFO  - ZigWheels website launched
+18:21:02.344 [pool-3-thread-1] INFO  - Hovering on: NEW BIKES
+18:21:02.344 [pool-3-thread-1] INFO  - Hovering NEW BIKES
+18:21:02.578 [pool-3-thread-3] INFO  - Navigated to application URL: https://www.zigwheels.com/
+18:21:02.578 [pool-3-thread-3] INFO  - STEP: User opens the application
+18:21:02.783 [pool-3-thread-2] INFO  - Click Login button
+18:21:02.784 [pool-3-thread-2] INFO  - Clicking Login button
+18:21:03.085 [pool-3-thread-2] INFO  - Click Google option
+18:21:03.085 [pool-3-thread-2] INFO  - Clicking Google button
+18:21:03.098 [pool-3-thread-3] INFO  - STEP: User clicks on MORE button
+18:21:03.098 [pool-3-thread-1] INFO  - Selecting option: Upcoming Bikes
+18:21:03.099 [pool-3-thread-1] INFO  - Click Upcoming Bikes
+18:21:03.417 [pool-3-thread-2] INFO  - Switching to Google tab
+18:21:03.418 [pool-3-thread-2] INFO  - Switching to Google login tab
+18:21:03.455 [pool-3-thread-2] INFO  - Entering invalid email
+18:21:03.456 [pool-3-thread-2] INFO  - Entering email: Rohan@.com
+18:21:06.991 [pool-3-thread-1] INFO  - ========== TEST EXECUTION FINISHED ==========
+18:21:07.446 [pool-3-thread-2] INFO  - Fetching error message
+18:21:07.587 [pool-3-thread-3] INFO  - STEP: User selects Chennai city
+18:21:07.588 [pool-3-thread-3] INFO  - Selecting Chennai city
+18:21:08.020 [pool-3-thread-2] INFO  - Error Message: Enter a valid email or phone number
+18:21:08.021 [pool-3-thread-2] INFO  - Captured Error Message: Enter a valid email or phone number
+18:21:08.079 [pool-3-thread-3] INFO  - STEP: Fetching used car models
+18:21:08.704 [pool-3-thread-3] INFO  - Car found: Hyundai Creta SX Adventure Edition
+18:21:08.708 [pool-3-thread-3] INFO  - Car found: Mercedes-Benz GLA Class 200
+18:21:08.712 [pool-3-thread-3] INFO  - Car found: Volvo S60 D4 KINETIC
+18:21:08.715 [pool-3-thread-3] INFO  - Car found: Honda Brio VX
+18:21:08.721 [pool-3-thread-3] INFO  - Car found: Tata Nexon XZ Plus S
+18:21:08.724 [pool-3-thread-3] INFO  - Car found: Maruti Wagon R VXI BS IV
+18:21:08.728 [pool-3-thread-3] INFO  - Car found: Renault KWID Climber 1.0 MT
+18:21:08.731 [pool-3-thread-3] INFO  - Car found: Honda City VX Apex Edition CVT
+18:21:08.735 [pool-3-thread-3] INFO  - Car found: Maruti Swift Dzire VXI AT BSVI
+18:21:08.738 [pool-3-thread-3] INFO  - Car found: Maruti Celerio VXI
+18:21:08.742 [pool-3-thread-3] INFO  - Car found: MG Hector Sharp DCT
+18:21:08.746 [pool-3-thread-3] INFO  - Car found: Toyota Corolla Altis 1.8 J
+18:21:09.006 [pool-3-thread-3] INFO  - All used cars written to Excel sheet: UsedCars
+18:21:10.494 [pool-3-thread-2] INFO  - ========== TEST EXECUTION FINISHED ==========
+18:21:11.142 [pool-3-thread-3] INFO  - ========== TEST EXECUTION FINISHED ==========
+18:24:10.026 [pool-3-thread-2] INFO  - ========== TEST EXECUTION STARTED ==========
+18:24:15.337 [pool-3-thread-2] INFO  - Browser initialized
+18:24:15.337 [pool-3-thread-3] INFO  - Browser initialized
+18:24:15.337 [pool-3-thread-1] INFO  - Browser initialized
+18:24:23.323 [pool-3-thread-3] INFO  - Navigated to application URL: https://www.zigwheels.com/
+18:24:23.326 [pool-3-thread-3] INFO  - STEP: User opens the application
+18:24:23.338 [pool-3-thread-1] INFO  - Navigated to application URL: https://www.zigwheels.com/
+18:24:23.342 [pool-3-thread-1] INFO  - ZigWheels website launched
+18:24:23.346 [pool-3-thread-1] INFO  - Hovering on: NEW BIKES
+18:24:23.346 [pool-3-thread-1] INFO  - Hovering NEW BIKES
+18:24:23.354 [pool-3-thread-2] INFO  - Navigated to application URL: https://www.zigwheels.com/
+18:24:23.363 [pool-3-thread-2] INFO  - User launched ZigWheels
+18:24:24.070 [pool-3-thread-2] INFO  - Click Login button
+18:24:24.070 [pool-3-thread-2] INFO  - Clicking Login button
+18:24:24.072 [pool-3-thread-3] INFO  - STEP: User clicks on MORE button
+18:24:24.202 [pool-3-thread-1] INFO  - Selecting option: Upcoming Bikes
+18:24:24.202 [pool-3-thread-1] INFO  - Click Upcoming Bikes
+18:24:24.399 [pool-3-thread-2] INFO  - Click Google option
+18:24:24.399 [pool-3-thread-2] INFO  - Clicking Google button
+18:24:24.732 [pool-3-thread-2] INFO  - Switching to Google tab
+18:24:24.734 [pool-3-thread-2] INFO  - Switching to Google login tab
+18:24:24.767 [pool-3-thread-2] INFO  - Entering invalid email
+18:24:24.767 [pool-3-thread-2] INFO  - Entering email: Rohan@.com
+18:24:28.882 [pool-3-thread-2] INFO  - Fetching error message
+18:24:30.577 [pool-3-thread-2] INFO  - Error Message: Enter a valid email or phone number
+18:24:30.578 [pool-3-thread-2] INFO  - Captured Error Message: Enter a valid email or phone number
+18:24:30.813 [pool-3-thread-3] INFO  - STEP: User selects Chennai city
+18:24:30.814 [pool-3-thread-3] INFO  - Selecting Chennai city
+18:24:31.355 [pool-3-thread-3] INFO  - STEP: Fetching used car models
+18:24:31.928 [pool-3-thread-3] INFO  - Car found: Honda City ZX CVT
+18:24:31.932 [pool-3-thread-3] INFO  - Car found: Maruti Baleno Zeta BSVI
+18:24:31.936 [pool-3-thread-3] INFO  - Car found: Toyota Etios Petrol TRD Sportivo
+18:24:31.941 [pool-3-thread-3] INFO  - Car found: Hyundai Creta SX Adventure Edition
+18:24:31.946 [pool-3-thread-3] INFO  - Car found: Mercedes-Benz GLA Class 200
+18:24:31.950 [pool-3-thread-3] INFO  - Car found: Volvo S60 D4 KINETIC
+18:24:31.953 [pool-3-thread-3] INFO  - Car found: Honda Brio VX
+18:24:31.958 [pool-3-thread-3] INFO  - Car found: Tata Nexon XZ Plus S
+18:24:31.961 [pool-3-thread-3] INFO  - Car found: Maruti Wagon R VXI BS IV
+18:24:31.965 [pool-3-thread-3] INFO  - Car found: Renault KWID Climber 1.0 MT
+18:24:31.968 [pool-3-thread-3] INFO  - Car found: Honda City VX Apex Edition CVT
+18:24:31.972 [pool-3-thread-3] INFO  - Car found: Maruti Swift Dzire VXI AT BSVI
+18:24:32.173 [pool-3-thread-3] INFO  - All used cars written to Excel sheet: UsedCars
+18:24:33.699 [pool-3-thread-2] INFO  - ========== TEST EXECUTION FINISHED ==========
+18:24:35.408 [pool-3-thread-3] INFO  - ========== TEST EXECUTION FINISHED ==========
+18:24:38.003 [pool-3-thread-1] INFO  - ========== TEST EXECUTION FINISHED ==========
+18:25:13.179 [main] INFO  - ========== TEST EXECUTION STARTED ==========
+18:25:15.077 [main] INFO  - Browser initialized
+18:25:18.734 [main] INFO  - Navigated to application URL: https://www.zigwheels.com/
+18:25:18.746 [main] INFO  - ZigWheels website launched
+18:25:18.748 [main] INFO  - Hovering on: NEW BIKES
+18:25:18.748 [main] INFO  - Hovering NEW BIKES
+18:25:19.283 [main] INFO  - Selecting option: Upcoming Bikes
+18:25:19.283 [main] INFO  - Click Upcoming Bikes
+18:25:21.695 [main] INFO  - Selecting manufacturer: Honda
+18:25:21.695 [main] INFO  - Clicking Honda
+18:25:22.850 [main] INFO  - Fallback to JS click
+18:25:24.046 [main] INFO  - Validating bike list displayed
+18:25:24.212 [main] INFO  - Filtering bikes under: 4 lakh
+18:25:24.374 [main] ERROR - Parsing issue: multiple points
+18:25:24.392 [main] ERROR - Parsing issue: multiple points
+18:25:24.411 [main] ERROR - Parsing issue: multiple points
+18:25:24.429 [main] ERROR - Parsing issue: multiple points
+18:25:24.446 [main] ERROR - Parsing issue: multiple points
+18:25:24.464 [main] ERROR - Parsing issue: multiple points
+18:25:24.480 [main] ERROR - Parsing issue: multiple points
+18:25:24.497 [main] ERROR - Parsing issue: multiple points
+18:25:24.526 [main] ERROR - Parsing issue: multiple points
+18:25:24.541 [main] ERROR - Parsing issue: multiple points
+18:25:24.576 [main] ERROR - Parsing issue: multiple points
+18:25:24.639 [main] ERROR - Parsing issue: multiple points
+18:25:24.733 [main] INFO  - Data written to Excel: UpcomingBikes
+18:25:26.807 [main] INFO  - ========== TEST EXECUTION FINISHED ==========
+22:48:42.900 [pool-3-thread-3] INFO  - ========== TEST EXECUTION STARTED ==========
+22:48:48.014 [pool-3-thread-3] INFO  - Browser initialized
+22:48:48.014 [pool-3-thread-1] INFO  - Browser initialized
+22:49:20.687 [pool-3-thread-1] INFO  - ========== TEST EXECUTION FINISHED ==========
+22:49:20.720 [pool-3-thread-3] INFO  - ========== TEST EXECUTION FINISHED ==========
+22:49:33.325 [pool-3-thread-2] INFO  - ========== TEST EXECUTION STARTED ==========
+22:49:36.434 [pool-3-thread-2] INFO  - Browser initialized
+22:49:36.434 [pool-3-thread-3] INFO  - Browser initialized
+22:49:36.438 [pool-3-thread-1] INFO  - Browser initialized
+22:49:48.621 [pool-3-thread-3] INFO  - Navigated to application URL: https://www.zigwheels.com/
+22:49:48.621 [pool-3-thread-1] INFO  - Navigated to application URL: https://www.zigwheels.com/
+22:49:48.623 [pool-3-thread-3] INFO  - STEP: User opens the application
+22:49:48.634 [pool-3-thread-1] INFO  - ZigWheels website launched
+22:49:48.638 [pool-3-thread-1] INFO  - Hovering on: NEW BIKES
+22:49:48.638 [pool-3-thread-1] INFO  - Hovering NEW BIKES
+22:50:08.520 [pool-3-thread-2] INFO  - ========== TEST EXECUTION FINISHED ==========
+22:50:20.726 [pool-3-thread-1] INFO  - ========== TEST EXECUTION FINISHED ==========
+22:50:20.864 [pool-3-thread-3] INFO  - ========== TEST EXECUTION FINISHED ==========
+22:51:20.650 [main] INFO  - ========== TEST EXECUTION STARTED ==========
+22:51:22.797 [main] INFO  - Browser initialized
+22:51:31.906 [main] INFO  - Navigated to application URL: https://www.zigwheels.com/
+22:51:31.958 [main] INFO  - User launched ZigWheels
+22:51:32.651 [main] INFO  - Click Login button
+22:51:32.651 [main] INFO  - Clicking Login button
+22:51:32.898 [main] INFO  - Click Google option
+22:51:32.898 [main] INFO  - Clicking Google button
+22:51:34.013 [main] INFO  - Switching to Google tab
+22:51:34.013 [main] INFO  - Switching to Google login tab
+22:51:47.353 [main] INFO  - ========== TEST EXECUTION FINISHED ==========
+22:51:47.406 [main] INFO  - ========== TEST EXECUTION STARTED ==========
+22:51:48.845 [main] INFO  - Browser initialized
+22:52:06.118 [main] INFO  - Navigated to application URL: https://www.zigwheels.com/
+22:52:06.124 [main] INFO  - ZigWheels website launched
+22:52:06.127 [main] INFO  - Hovering on: NEW BIKES
+22:52:06.129 [main] INFO  - Hovering NEW BIKES
+22:52:06.863 [main] INFO  - Selecting option: Upcoming Bikes
+22:52:06.863 [main] INFO  - Click Upcoming Bikes
+22:52:09.378 [main] INFO  - Selecting manufacturer: Honda
+22:52:09.378 [main] INFO  - Clicking Honda
+22:52:10.573 [main] INFO  - Fallback to JS click
+22:52:13.071 [main] INFO  - Validating bike list displayed
+22:52:13.250 [main] INFO  - Filtering bikes under: 4 lakh
+22:52:13.450 [main] ERROR - Parsing issue: multiple points
+22:52:13.468 [main] ERROR - Parsing issue: multiple points
+22:52:13.483 [main] ERROR - Parsing issue: multiple points
+22:52:13.500 [main] ERROR - Parsing issue: multiple points
+22:52:13.514 [main] ERROR - Parsing issue: multiple points
+22:52:13.530 [main] ERROR - Parsing issue: multiple points
+22:52:13.548 [main] ERROR - Parsing issue: multiple points
+22:52:13.568 [main] ERROR - Parsing issue: multiple points
+22:52:13.605 [main] ERROR - Parsing issue: multiple points
+22:52:13.617 [main] ERROR - Parsing issue: multiple points
+22:52:13.652 [main] ERROR - Parsing issue: multiple points
+22:52:13.724 [main] ERROR - Parsing issue: multiple points
+22:52:13.868 [main] INFO  - Data written to Excel: UpcomingBikes
+22:52:15.879 [main] INFO  - ========== TEST EXECUTION FINISHED ==========
+22:52:15.891 [main] INFO  - ========== TEST EXECUTION STARTED ==========
+22:52:17.045 [main] INFO  - Browser initialized
+22:52:19.509 [main] INFO  - Navigated to application URL: https://www.zigwheels.com/
+22:52:19.510 [main] INFO  - STEP: User opens the application
+22:52:21.239 [main] INFO  - STEP: User clicks on MORE button
+22:52:34.451 [main] INFO  - STEP: User selects Chennai city
+22:52:34.451 [main] INFO  - Selecting Chennai city
+22:52:34.875 [main] INFO  - STEP: Fetching used car models
+22:52:35.241 [main] INFO  - Car found: Maruti Swift VXI
+22:52:35.251 [main] INFO  - Car found: Volkswagen Polo 1.0 MPI Highline Plus
+22:52:35.258 [main] INFO  - Car found: Maruti Eeco 7 Seater Standard BSIV
+22:52:35.265 [main] INFO  - Car found: Honda Jazz 1.2 V i VTEC
+22:52:35.265 [main] INFO  - Car found: Nissan Magnite XE
+22:52:35.273 [main] INFO  - Car found: Ford Freestyle Titanium Plus
+22:52:35.273 [main] INFO  - Car found: Maruti Wagon R LXI Minor
+22:52:35.284 [main] INFO  - Car found: Maruti Alto 800 VXI BSVI
+22:52:35.284 [main] INFO  - Car found: Maruti Wagon R VXI CNG
+22:52:35.290 [main] INFO  - Car found: Hyundai Creta SX BSVI
+22:52:35.299 [main] INFO  - Car found: Toyota Fortuner 2.8 4WD AT BSIV
+22:52:35.300 [main] INFO  - Car found: Hyundai i10 Magna 1.2
+22:52:35.545 [main] INFO  - All used cars written to Excel sheet: UsedCars
+22:52:37.666 [main] INFO  - ========== TEST EXECUTION FINISHED ==========
+22:53:34.617 [main] INFO  - ========== TEST EXECUTION STARTED ==========
+22:53:36.612 [main] INFO  - Browser initialized
+22:53:48.028 [main] INFO  - Navigated to application URL: https://www.zigwheels.com/
+22:53:48.048 [main] INFO  - User launched ZigWheels
+22:53:48.645 [main] INFO  - Click Login button
+22:53:48.645 [main] INFO  - Clicking Login button
+22:53:48.912 [main] INFO  - Click Google option
+22:53:48.912 [main] INFO  - Clicking Google button
+22:53:49.270 [main] INFO  - Switching to Google tab
+22:53:49.270 [main] INFO  - Switching to Google login tab
+22:53:49.304 [main] INFO  - Entering invalid email
+22:53:49.304 [main] INFO  - Entering email: Rohan@.com
+22:53:59.801 [main] INFO  - Fetching error message
+22:54:00.380 [main] INFO  - Error Message: Enter a valid email or phone number
+22:54:00.380 [main] INFO  - Captured Error Message: Enter a valid email or phone number
+22:54:03.204 [main] INFO  - ========== TEST EXECUTION FINISHED ==========
+22:54:03.219 [main] INFO  - ========== TEST EXECUTION STARTED ==========
+22:54:04.574 [main] INFO  - Browser initialized
+22:54:13.009 [main] INFO  - Navigated to application URL: https://www.zigwheels.com/
+22:54:13.014 [main] INFO  - ZigWheels website launched
+22:54:13.014 [main] INFO  - Hovering on: NEW BIKES
+22:54:13.014 [main] INFO  - Hovering NEW BIKES
+22:54:13.707 [main] INFO  - Selecting option: Upcoming Bikes
+22:54:13.707 [main] INFO  - Click Upcoming Bikes
+22:54:26.016 [main] INFO  - Selecting manufacturer: Honda
+22:54:26.018 [main] INFO  - Clicking Honda
+22:54:27.294 [main] INFO  - Fallback to JS click
+22:54:37.301 [main] INFO  - Validating bike list displayed
+22:54:37.499 [main] INFO  - Filtering bikes under: 4 lakh
+22:54:37.727 [main] ERROR - Parsing issue: multiple points
+22:54:37.741 [main] ERROR - Parsing issue: multiple points
+22:54:37.777 [main] ERROR - Parsing issue: multiple points
+22:54:37.800 [main] ERROR - Parsing issue: multiple points
+22:54:37.823 [main] ERROR - Parsing issue: multiple points
+22:54:37.838 [main] ERROR - Parsing issue: multiple points
+22:54:37.871 [main] ERROR - Parsing issue: multiple points
+22:54:37.910 [main] ERROR - Parsing issue: multiple points
+22:54:37.975 [main] ERROR - Parsing issue: multiple points
+22:54:38.003 [main] ERROR - Parsing issue: multiple points
+22:54:38.049 [main] ERROR - Parsing issue: multiple points
+22:54:38.148 [main] ERROR - Parsing issue: multiple points
+22:54:38.326 [main] INFO  - Data written to Excel: UpcomingBikes
+22:54:41.293 [main] INFO  - ========== TEST EXECUTION FINISHED ==========
+22:54:41.308 [main] INFO  - ========== TEST EXECUTION STARTED ==========
+22:54:42.638 [main] INFO  - Browser initialized
+22:54:51.160 [main] INFO  - Navigated to application URL: https://www.zigwheels.com/
+22:54:51.162 [main] INFO  - STEP: User opens the application
+22:54:51.723 [main] INFO  - STEP: User clicks on MORE button
+22:54:56.838 [main] INFO  - STEP: User selects Chennai city
+22:54:56.838 [main] INFO  - Selecting Chennai city
+22:54:57.378 [main] INFO  - STEP: Fetching used car models
+22:54:58.210 [main] INFO  - Car found: Hyundai Verna SX Opt
+22:54:58.210 [main] INFO  - Car found: Tata Nexon XZ Plus DualTone Roof
+22:54:58.220 [main] INFO  - Car found: Maruti Ciaz Zeta BSVI
+22:54:58.220 [main] INFO  - Car found: Hyundai i20 Sportz 1.2
+22:54:58.231 [main] INFO  - Car found: Maruti Swift VXI AMT
+22:54:58.236 [main] INFO  - Car found: Hyundai Venue SX Turbo iMT
+22:54:58.240 [main] INFO  - Car found: 60 Used Honda City
+22:54:58.245 [main] INFO  - Car found: 54 Used Hyundai i20
+22:54:58.249 [main] INFO  - Car found: 54 Used Maruti Swift
+22:54:58.252 [main] INFO  - Car found: 44 Used Hyundai Creta
+22:54:58.256 [main] INFO  - Car found: 40 Used Honda Amaze
+22:54:58.258 [main] INFO  - Car found: 40 Used Kia Seltos
+22:54:58.262 [main] INFO  - Car found: 28 Used Volkswagen Polo
+22:54:58.266 [main] INFO  - Car found: 28 Used Renault KWID
+22:54:58.270 [main] INFO  - Car found: 27 Used Maruti Baleno
+22:54:58.274 [main] INFO  - Car found: Honda City i VTEC SV
+22:54:58.278 [main] INFO  - Car found: Hyundai Santro Sportz BSIV
+22:54:58.280 [main] INFO  - Car found: Hyundai Verna 1.6 SX VTVT
+22:54:58.284 [main] INFO  - Car found: BMW X5 xDrive 30d Design Pure Experience 5 Seater
+22:54:58.288 [main] INFO  - Car found: Skoda Rapid 1.5 TDI Ambition With Alloy Wheel
+22:54:58.292 [main] INFO  - Car found: Land Rover Range Rover Velar Dynamic HSE Diesel
+22:54:58.460 [main] INFO  - All used cars written to Excel sheet: UsedCars
+22:55:00.768 [main] INFO  - ========== TEST EXECUTION FINISHED ==========
+23:10:54.001 [pool-3-thread-1] INFO  - ========== TEST EXECUTION STARTED ==========
+23:10:57.250 [pool-3-thread-3] INFO  - Browser initialized
+23:10:57.250 [pool-3-thread-2] INFO  - Browser initialized
+23:10:57.252 [pool-3-thread-1] INFO  - Browser initialized
+23:11:29.912 [pool-3-thread-2] INFO  - ========== TEST EXECUTION FINISHED ==========
+23:11:30.068 [pool-3-thread-3] INFO  - ========== TEST EXECUTION FINISHED ==========
+23:11:30.076 [pool-3-thread-3] INFO  - ========== TEST EXECUTION STARTED ==========
+23:11:30.117 [pool-3-thread-1] INFO  - ========== TEST EXECUTION FINISHED ==========
+23:11:31.289 [pool-3-thread-3] INFO  - Browser initialized
+23:11:54.986 [pool-3-thread-3] INFO  - Navigated to application URL: https://www.zigwheels.com/
+23:11:55.004 [pool-3-thread-3] INFO  - ZigWheels website launched
+23:11:55.006 [pool-3-thread-3] INFO  - Hovering on: NEW BIKES
+23:11:55.006 [pool-3-thread-3] INFO  - Hovering NEW BIKES
+23:12:00.934 [pool-3-thread-3] INFO  - Selecting option: Upcoming Bikes
+23:12:00.934 [pool-3-thread-3] INFO  - Click Upcoming Bikes
+23:12:13.476 [pool-3-thread-3] INFO  - ========== TEST EXECUTION FINISHED ==========
+23:12:13.488 [pool-3-thread-3] INFO  - ========== TEST EXECUTION STARTED ==========
+23:12:14.904 [pool-3-thread-3] INFO  - Browser initialized
+23:12:41.836 [pool-3-thread-3] INFO  - Navigated to application URL: https://www.zigwheels.com/
+23:12:41.836 [pool-3-thread-3] INFO  - STEP: User opens the application
+23:12:42.403 [pool-3-thread-3] INFO  - STEP: User clicks on MORE button
+23:12:45.488 [pool-3-thread-3] INFO  - STEP: User selects Chennai city
+23:12:45.488 [pool-3-thread-3] INFO  - Selecting Chennai city
+23:12:52.989 [pool-3-thread-3] ERROR - Screenshot error: invalid session id
+Build info: version: '4.43.0', revision: 'dd0f534'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [bb58ebefaefbb422a52a8b4140b09442, screenshot {}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\2487745\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62165}, goog:processID: 29408, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62165/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: bb58ebefaefbb422a52a8b4140b09442
+23:12:53.011 [pool-3-thread-3] INFO  - ========== TEST EXECUTION FINISHED ==========
+23:13:15.079 [pool-3-thread-2] INFO  - ========== TEST EXECUTION STARTED ==========
+23:13:18.052 [pool-3-thread-1] INFO  - Browser initialized
+23:13:18.086 [pool-3-thread-3] INFO  - Browser initialized
+23:13:18.096 [pool-3-thread-2] INFO  - Browser initialized
+23:13:25.909 [pool-3-thread-1] INFO  - Navigated to application URL: https://www.zigwheels.com/
+23:13:25.994 [pool-3-thread-1] INFO  - ZigWheels website launched
+23:13:26.001 [pool-3-thread-1] INFO  - Hovering on: NEW BIKES
+23:13:26.003 [pool-3-thread-1] INFO  - Hovering NEW BIKES
+23:13:50.801 [pool-3-thread-3] INFO  - ========== TEST EXECUTION FINISHED ==========
+23:13:50.814 [pool-3-thread-3] INFO  - ========== TEST EXECUTION STARTED ==========
+23:13:50.827 [pool-3-thread-2] INFO  - ========== TEST EXECUTION FINISHED ==========
+23:13:52.032 [pool-3-thread-3] INFO  - Browser initialized
+23:13:58.810 [pool-3-thread-1] INFO  - ========== TEST EXECUTION FINISHED ==========
+23:14:24.869 [pool-3-thread-3] INFO  - ========== TEST EXECUTION FINISHED ==========
+23:14:24.877 [pool-3-thread-3] INFO  - ========== TEST EXECUTION STARTED ==========
+23:14:26.072 [pool-3-thread-3] INFO  - Browser initialized
+23:14:43.807 [pool-3-thread-3] INFO  - Navigated to application URL: https://www.zigwheels.com/
+23:14:43.823 [pool-3-thread-3] INFO  - STEP: User opens the application
+23:14:44.219 [pool-3-thread-3] INFO  - STEP: User clicks on MORE button
+23:14:53.203 [pool-3-thread-3] INFO  - STEP: User selects Chennai city
+23:14:53.203 [pool-3-thread-3] INFO  - Selecting Chennai city
+23:14:53.737 [pool-3-thread-3] INFO  - STEP: Fetching used car models
+23:14:54.512 [pool-3-thread-3] INFO  - Car found: Volkswagen Polo 1.0 MPI Trendline
+23:14:54.516 [pool-3-thread-3] INFO  - Car found: Renault KWID 1.0 RXT AMT Opt
+23:14:54.521 [pool-3-thread-3] INFO  - Car found: MG Astor Savvy CVT Red BSVI
+23:14:54.523 [pool-3-thread-3] INFO  - Car found: Maruti Wagon R VXI BS IV
+23:14:54.529 [pool-3-thread-3] INFO  - Car found: Maruti Alto 800 LXI
+23:14:54.535 [pool-3-thread-3] INFO  - Car found: Maruti Wagon R VXI BS IV
+23:14:54.539 [pool-3-thread-3] INFO  - Car found: Maruti Alto 800 LXI
+23:14:54.544 [pool-3-thread-3] INFO  - Car found: Renault Triber RXT BSVI
+23:14:54.547 [pool-3-thread-3] INFO  - Car found: Maruti Eeco 7 Seater STD (O)
+23:14:54.551 [pool-3-thread-3] INFO  - Car found: Maruti Swift VXI
+23:14:54.556 [pool-3-thread-3] INFO  - Car found: Volkswagen Polo 1.0 MPI Highline Plus
+23:14:54.556 [pool-3-thread-3] INFO  - Car found: Maruti Eeco 7 Seater Standard BSIV
+23:14:54.784 [pool-3-thread-3] INFO  - All used cars written to Excel sheet: UsedCars
+23:14:56.949 [pool-3-thread-3] INFO  - ========== TEST EXECUTION FINISHED ==========
